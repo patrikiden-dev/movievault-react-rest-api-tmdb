@@ -1,14 +1,14 @@
-import {Route, Routes} from "react-router";
-import HomePage from "@/routes";
-import RootLayout from "@/components/layout/root-layout.tsx";
+import { createBrowserRouter } from 'react-router';
+import HomePage from '@/routes';
+import RootLayout from '@/components/layout/root-layout';
+import { WatchlistPage } from '@/features/movies';
 
-
-export default function AppRouter() {
-    return (
-        <Routes>
-            <Route element={<RootLayout />}>
-                <Route index element={<HomePage />} />
-            </Route>
-        </Routes>
-    );
-}
+export const router = createBrowserRouter([
+  {
+    element: <RootLayout />,
+    children: [
+      { index: true, element: <HomePage /> },
+      { path: 'watchlist', element: <WatchlistPage /> },
+    ],
+  },
+]);

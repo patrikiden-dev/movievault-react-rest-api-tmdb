@@ -1,5 +1,15 @@
-import { QueryClient, QueryCache, MutationCache } from '@tanstack/react-query';
-import { toast } from '@/components/ui/toast';
+import { QueryClient } from '@tanstack/react-query';
+
+export const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      staleTime: 1000 * 60,
+      refetchOnWindowFocus: false,
+      retry: 1,
+    },
+  },
+});
+
 
 /**
  * TanStack Query automatically handles loading, errors and caching.
@@ -12,7 +22,11 @@ import { toast } from '@/components/ui/toast';
  * staleTime:               1000 * 15,      - 15 seconds, stale time
  * gcTime:                  1000 * 30,      - 30 seconds, garbage collection time
  * retry:                   2               - How many times it should retry before it gives an error
- */
+
+
+ import { toast } from '@/shared/components/ui/toast';
+ import { QueryClient, QueryCache, MutationCache } from '@tanstack/react-query';
+
 export const queryClient = new QueryClient({
     queryCache: new QueryCache({
         onError: (error, query) => {
@@ -54,3 +68,4 @@ export const queryClient = new QueryClient({
         },
     },
 });
+ */

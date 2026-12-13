@@ -1,0 +1,6 @@
+{
+  "emailRequired": "Email is required",
+  "invalidEmail": "Invalid email address",
+  "passwordRequired": "Password is required",
+  "passwordMin": "Password must contain at least {{count}} characters"
+}

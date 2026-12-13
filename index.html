@@ -9,7 +9,56 @@
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="MovieVault" />
+
     <link rel="manifest" href="/site.webmanifest" />
+    <!-- Initialize theme before rendering (Prevent theme flashing) -->
+    <script>
+      (() => {
+        const STORAGE_KEY = "app-theme";
+
+        let theme = "system";
+
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+
+          if (raw !== null) {
+            const parsed = JSON.parse(raw);
+
+            if (
+              parsed &&
+              typeof parsed === "object" &&
+              ["light", "dark", "system"].includes(
+                parsed.theme
+              )
+            ) {
+              theme = parsed.theme;
+            }
+          }
+        } catch {
+          // Use system theme if storage is unavailable
+          // or contains invalid JSON.
+        }
+
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)"
+        ).matches;
+
+        const resolvedTheme =
+          theme === "system"
+            ? prefersDark
+              ? "dark"
+              : "light"
+            : theme;
+
+        document.documentElement.classList.toggle(
+          "dark",
+          resolvedTheme === "dark"
+        );
+
+        document.documentElement.style.colorScheme =
+          resolvedTheme;
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -5,7 +5,8 @@
 @import "@fontsource-variable/plus-jakarta-sans";
 @import "@fontsource-variable/jetbrains-mono";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&:where(.dark, .dark *));
+/* @custom-variant dark (&:is(.dark *));  */
 
 :root {
     --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
@@ -23,10 +24,13 @@
 
     --popover-foreground: oklch(0.145 0 0);
 
-    --primary: oklch(0.205 0 0);
-
+    --primary: oklch(62.3% 0.181 253.5);
     --primary-foreground: oklch(0.985 0 0);
 
+    /* Original from Shadcn/ui
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    */
     --secondary: oklch(0.97 0 0);
 
     --secondary-foreground: oklch(0.205 0 0);
@@ -36,7 +40,6 @@
     --muted-foreground: oklch(0.556 0 0);
 
     --accent: oklch(0.97 0 0);
-
     --accent-foreground: oklch(0.205 0 0);
 
     --destructive: oklch(0.577 0.245 27.325);
@@ -172,9 +175,12 @@
     --popover-foreground: oklch(0.985 0 0);
 
     --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(62.3% 0.181 253.5);
 
+    /* Original from Shadcn/ui
+    --primary: oklch(0.922 0 0);
     --primary-foreground: oklch(0.205 0 0);
-
+    */
     --secondary: oklch(0.269 0 0);
 
     --secondary-foreground: oklch(0.985 0 0);

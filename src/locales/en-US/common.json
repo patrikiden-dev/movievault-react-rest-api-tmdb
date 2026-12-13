@@ -1,0 +1,29 @@
+{
+  "home": "Home",
+  "movies": "Movies",
+  "watchlist": "Watchlist",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "welcome": "Welcome",
+  "loading": "Loading...",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "search": "Search",
+  "notFound": "Page not found",
+  "edit": "Edit",
+  "error": "Something went wrong",
+  "themes": { "light": "Light", "dark": "Dark", "system": "System" },
+  "homeDescription": "Discover popular movies and keep the ones you want to watch close at hand.",
+  "popularMovies": "Popular movies",
+  "browseMovies": "Browse movies",
+  "posterAlt": "{{title}} poster",
+  "noPoster": "No poster available",
+  "noOverview": "No overview available.",
+  "actions": {
+    "submit": "Submit",
+    "continue": "Continue",
+    "back": "Back"
+  }
+}

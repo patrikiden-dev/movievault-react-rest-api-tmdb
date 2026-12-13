@@ -1,0 +1,29 @@
+{
+  "home": "Hem",
+  "movies": "Filmer",
+  "watchlist": "Bevakningslista",
+  "settings": "Inställningar",
+  "language": "Språk",
+  "theme": "Tema",
+  "welcome": "Välkommen",
+  "loading": "Laddar...",
+  "save": "Spara",
+  "cancel": "Avbryt",
+  "delete": "Ta bort",
+  "search": "Sök",
+  "notFound": "Sidan kunde inte hittas",
+  "edit": "Redigera",
+  "error": "Något gick fel",
+  "themes": { "light": "Ljust", "dark": "Mörkt", "system": "System" },
+  "homeDescription": "Upptäck populära filmer och spara dem du vill se.",
+  "popularMovies": "Populära filmer",
+  "browseMovies": "Utforska filmer",
+  "posterAlt": "Affisch för {{title}}",
+  "noPoster": "Affisch saknas",
+  "noOverview": "Ingen beskrivning tillgänglig.",
+  "actions": {
+    "submit": "Skicka",
+    "continue": "Fortsätt",
+    "back": "Tillbaka"
+  }
+}

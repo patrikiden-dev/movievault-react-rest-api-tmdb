@@ -1,13 +1,21 @@
-import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
-import Providers from '@/app/providers';
-import AppRouter from '@/app/router';
-import '@/index.css';
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { RouterProvider } from 'react-router';
+import { AppProvider } from '@/app/providers/app-provider';
+import { router } from '@/app/router';
 
-createRoot(document.getElementById('root')!).render(
-    <StrictMode>
-        <Providers>
-            <AppRouter />
-        </Providers>
-    </StrictMode>,
+import '@/app/styles/index.css';
+
+const rootElement = document.getElementById('root');
+
+if (!rootElement) {
+  throw new Error('Root element "#root" not found. Check your index.html.');
+}
+
+ReactDOM.createRoot(rootElement).render(
+  <React.StrictMode>
+    <AppProvider>
+      <RouterProvider router={router} />
+    </AppProvider>
+  </React.StrictMode>
 );

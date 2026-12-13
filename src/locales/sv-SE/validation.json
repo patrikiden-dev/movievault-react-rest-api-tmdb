@@ -1,0 +1,6 @@
+{
+  "emailRequired": "E-postadress krävs",
+  "invalidEmail": "Ogiltig e-postadress",
+  "passwordRequired": "Lösenord krävs",
+  "passwordMin": "Lösenordet måste innehålla minst {{count}} tecken"
+}
